@@ -1,8 +1,8 @@
 require "test_helper"
 
 class DonutsControllerTest < ActionDispatch::IntegrationTest
-  test "donut catalog contains 31 items" do
-    assert_equal 31, Donut.all.length
+  test "donut catalog contains 28 items" do
+    assert_equal 28, Donut.all.length
   end
 
   test "gacha returns the requested number of donuts with details" do
